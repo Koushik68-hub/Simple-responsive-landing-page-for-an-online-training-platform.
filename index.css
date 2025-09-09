@@ -1,0 +1,158 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-image: url("study.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+header{
+    text-align: center;
+}
+header .para1{
+    color: blue;
+    padding-top: 30px;
+    font-size: 20px;
+} 
+header .heading1{
+    padding-top: 12px;
+    font-size: 35px;
+    color: red;
+}
+header .para2{
+    padding: 20px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.916)
+}
+header .btn{
+    height: 40px;
+    width: 72px;
+    margin: 20px;
+    font-size: 17px;
+    border: 0 solid transparent;
+    border-radius: 10px;
+    background-color: rgb(94, 160, 252);
+    cursor: pointer;
+    color: white;
+}
+header .btn:hover{
+    background-color: orange;
+    color: blue;
+    transition: 1s;
+}
+.main{
+    margin: 0;
+    padding:0 ;
+    display: flex;
+}
+section{
+    height: 320px;
+    width: 400px;
+    background-color: #d8d7d7;
+    margin: 30px 25px 10px 25px;
+    border-radius: 10px;
+
+}
+.logo-box{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(109, 244, 122);
+    position: static;
+    margin: 20px;
+    border-radius: 10px
+} 
+
+.heart{
+    font-size: 40px;
+    text-align: center;
+    padding-top: 20px;
+}
+.name{
+    padding-left: 20px;
+    font-size: 18px; 
+}
+hr{
+    width: 70px;
+    background-color: orange;
+    height: 2px;
+    border-radius: 3px;
+    margin-left: 20px;
+}
+.text{
+    padding-left: 20px;
+}
+
+.section-2{
+    height: 320px;
+    width: 400px;
+    background-color: #17baf6;
+    margin: 30px 25px 10px 25px;
+    border-radius: 10px;
+
+}
+.logo-box2{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(4, 136, 176);
+    position: static;
+    margin: 20px;
+    border-radius: 10px
+} 
+.heart-2{
+    font-size: 40px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.name-2{
+    padding-left: 20px;
+    font-size: 18px; 
+}
+.hr-2{
+    width: 70px;
+    background-color: rgb(211, 211, 210);
+    height: 2px;
+    border-radius: 3px;
+    margin-left: 20px;
+}
+.text-2{
+    padding-left: 20px;
+}
+footer{
+    background-color: rgb(28, 21, 21);
+    height: 40px;
+}
+footer p{
+    text-align: center;
+    padding-top: 8px;
+    color: white;
+}
+
+/* Mobile Responsive Code */
+
+@media only screen and (max-width: 900px) {
+    body{
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+    }
+    .main{
+        flex-direction: column;
+        align-items: center;    
+    }
+
+    header .heading1{
+        font-size: 28px;
+    }
+    header .para2{
+        font-size: 16px;
+        padding: 10px;
+    }
+    header .btn{
+        width: 100px;
+        font-size: 16px;
+    }
+
+}
